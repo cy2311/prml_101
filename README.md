@@ -12,7 +12,7 @@
 ## 快速开始
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/prml_101.git
+git clone https://github.com/cy2311/prml_101.git
 cd prml_101
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
