@@ -10,3 +10,6 @@ venv/
 
 # OS
 .DS_Store
+
+# 本地记忆（含项目笔记/偏好，不应进入公开仓库）
+.workbuddy/
